@@ -16,6 +16,9 @@ if type brew &>/dev/null; then
     # Fix with `compaudit | xargs chmod g-w`
 fi
 
+# Speed up `git checkout` completion
+zstyle ':completion:*:*:git-checkout:*' tag-order 'heads-local heads tree-ishs commits'
+
 # Load antigen
 source ~/antigen.zsh 
 
